@@ -2,7 +2,7 @@
 <html lang="pt-br">
 <head>
 <meta charset="UTF-8">
-<title>I Love You eclipse</title>
+<title>I Love You jocemar</title>
 <style>
 html, body {
     margin: 0;
@@ -67,7 +67,7 @@ function drawText(time) {
     ctx.shadowBlur = 25 + Math.sin(time * 4) * 10;
 
     ctx.fillStyle = "rgba(255,200,220,1)";
-    ctx.fillText("I love you Hermione", w/2, h/2);
+    ctx.fillText("I love you jocemar", w/2, h/2);
     ctx.restore();
 }
 
@@ -110,4 +110,5 @@ animate();
 
 </body>
 </html>
+
 
